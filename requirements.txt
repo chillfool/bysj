@@ -1,0 +1,23 @@
+# Core numerical / ML
+numpy>=1.24
+scikit-learn>=1.3
+tqdm>=4.66
+
+# Deep learning
+torch>=2.2
+transformers>=4.40
+
+# Vision
+ultralytics>=8.2
+opencv-python>=4.8
+Pillow>=10.0
+
+# Agent / LLM orchestration
+langchain>=0.3
+langchain-core>=0.3
+langchain-openai>=0.2
+pydantic-settings>=2.2
+
+# Optional HTTP caller script (maincanuse.py)
+requests>=2.31
+
